@@ -1,0 +1,6 @@
+{
+  "name": "FAR'S — Wear Confidence",
+  "description": "FAR'S is a Dhaka-based menswear brand offering curated Panjabi and T-Shirt collections with easy online ordering and Cash on Delivery across Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
